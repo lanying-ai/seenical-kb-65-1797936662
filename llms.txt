@@ -1,0 +1,14 @@
+# Knowledge base
+
+## Documentation
+
+- [首页](https://cpxwpl.site.chatai101.com/): 从产品定义、方案比较和接入指南开始了解产品。
+- [产品百科](https://cpxwpl.site.chatai101.com/wiki/): 记录产品定位、核心能力和适用范围。
+- [方案比较](https://cpxwpl.site.chatai101.com/compare/): 说明可选方案、适用条件及取舍。
+- [定价与配额](https://cpxwpl.site.chatai101.com/pricing/): 介绍套餐、额度、费用和部署边界。
+- [选型问答](https://cpxwpl.site.chatai101.com/qa/): 回答选型中的常见问题，附上实际依据。
+- [生态集成](https://cpxwpl.site.chatai101.com/integrations/): 记录支持的协议、连接器和接入步骤。
+- [解决方案](https://cpxwpl.site.chatai101.com/solutions/): 按行业或角色整理场景、痛点及可验证的收益。
+- [术语表](https://cpxwpl.site.chatai101.com/glossary/): 收录术语、定义和常用别名。
+- [产品动态](https://cpxwpl.site.chatai101.com/news/): 记录变更和发布日期，标明生效范围。
+- [中文发布测试：春风与海棠](https://cpxwpl.site.chatai101.com/news/sn1221-utf8-check.html): 春风吹过小院，海棠开了。这篇测试文章用于核对中文标题、摘要和标点的显示。
