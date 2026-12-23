@@ -9,3 +9,4 @@
 * [解决方案](solutions/README.md)
 * [术语表](glossary/README.md)
 * [产品动态](news/README.md)
+  * [中文发布测试：春风与海棠](news/sn1221-utf8-check.md)
