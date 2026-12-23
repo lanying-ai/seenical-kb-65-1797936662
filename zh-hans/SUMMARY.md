@@ -7,6 +7,8 @@
 * [方案比较](compare/README.md)
 * [定价与配额](pricing/README.md)
 * [选型问答](qa/README.md)
+  * [最新](qa/latest/README.md)
+    * [松塔样品台团队版：虚构验收中，双人示例再加入 7 位同事还剩几个成员席位？](qa/team-seat-count-example-213-20261223-1-1-1797997723.md)
 * [生态集成](integrations/README.md)
 * [解决方案](solutions/README.md)
 * [术语表](glossary/README.md)
