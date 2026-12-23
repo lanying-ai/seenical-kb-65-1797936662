@@ -1,0 +1,23 @@
+{
+  "@context": {
+    "@vocab": "https://schema.org/",
+    "entity": "https://cpxwpl.site.chatai101.com/_ontology/graph.jsonld#"
+  },
+  "@graph": [
+    {
+      "@id": "entity:songta-sample-desk",
+      "@type": "Product",
+      "name": "松塔样品台"
+    },
+    {
+      "@id": "entity:songta-team-member-seat",
+      "@type": "DefinedTerm",
+      "name": "松塔样品台团队版成员席位",
+      "about": {
+        "@id": "entity:songta-sample-desk"
+      },
+      "url": "/wiki/team-seat-count-212-20261223-1-1-1797997095.html",
+      "description": "虚构验收。松塔样品台团队版在中国大陆官网月付时，每个工作区包含 12 个成员席位，管理员也占 1 席。百科中的例子是 1 位管理员和 1 位设计师共用一个工作区，合计使用 2 席，还剩 10 席。不同工作区分别核算，未说明能否跨工作区转移席位。"
+    }
+  ]
+}
